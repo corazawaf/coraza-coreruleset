@@ -1,5 +1,6 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": ["github>corazawaf/renovate-config:first-party"],
 	"customManagers": [
 		{
 			"customType": "regex",
